@@ -1,0 +1,11 @@
+project: savantenvs/paparazzi
+target: fuzz_framed_ring_buffer
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_framed_ring_buffer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_framed_ring_buffer/testsuite

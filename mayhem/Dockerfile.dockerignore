@@ -1,0 +1,7 @@
+# Effective .dockerignore for `docker build -f mayhem/Dockerfile .` (BuildKit prefers this file).
+# Keep the full repo including .git; drop only local build outputs.
+mayhem/out/
+*.o
+*.a
+*.so
+**/__pycache__/
